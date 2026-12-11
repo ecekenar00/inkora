@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inkora Koleksiyonum</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!--header-->
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="header-left">
+                <a href="index.html" class="logo">
+                    ink<span class="ink-drop" aria-hidden="true"></span>ra
+                </a>
+                <a href="index.html" class="nav-text-link">Ana Sayfa</a>
+            </div>
+
+            <div class="header-search">
+                <input type="text" id="collectionSearchInput" placeholder="Ara" aria-label="Koleksiyonda ara">
+            </div>
+
+            <nav class="header-nav">
+                <a href="hakkinda.html" class="nav-text-link">Hakkımızda</a>
+                <a href="paylas.html" class="nav-text-link">Eser Paylaş</a>
+                <a href="koleksiyon.html" class="btn-gradient btn-sm">Koleksiyon</a>
+                <div class="auth-buttons" id="authButtons">
+                    <a href="giris.html" class="btn-dark-pill btn-sm">Giriş Yap</a>
+                    <a href="kayit.html" class="btn-dark-pill btn-sm">Kayıt Ol</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container main-content">
+        <!-- Üst Başlık ve İstatistik -->
+        <section class="collection-hero">
+            <div class="collection-hero-text">
+                <h1>Kaydedilen <span class="gradient-text">Koleksiyon</span></h1>
+                <p>Yıldızladığın tüm eserler burada saklanır.</p>
+            </div>
+            <div class="collection-hero-actions">
+                <span class="collection-count" id="collectionCount">0 Eser</span>
+                <button type="button" class="btn-dark-pill btn-sm" id="clearCollectionBtn" style="display: none;">
+                    Tümünü Temizle
+                </button>
+            </div>
+        </section>
+
+        <!--koleksiyon kartları-->
+        <section class="gallery-grid" id="collectionGrid"></section>
+
+        <!--boş durum kartı-->
+        <section class="collection-empty" id="emptyCollection" style="display: none;">
+            <div class="empty-icon" aria-hidden="true">☆</div>
+            <h2>Koleksiyonun henüz boş</h2>
+            <p>Ana sayfadaki eserlerin sağ üstündeki yıldız ikonuna tıklayarak kendi ilham panonu oluşturabilirsin.</p>
+            <a href="index.html" class="btn-gradient btn-sm">Galeriyi Keşfet</a>
+        </section>
+    </main>
+
+    <!--footer-->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <a href="index.html" class="logo logo-sm">
+                ink<span class="ink-drop" aria-hidden="true"></span>ra
+            </a>
+            <p>&copy; 2026 Inkora Sanat ve İlham Platformu. Tüm hakları saklıdır.</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

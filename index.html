@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inkora</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header-->
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="header-left">
+                <a href="index.html" class="logo">
+                    ink<span class="ink-drop" aria-hidden="true"></span>ra
+                </a>
+                <a href="index.html" class="btn-gradient nav-home-btn">Ana Sayfa</a>
+            </div>
+
+            <!--Arama çubuğu-->
+            <div class="header-search">
+                <input type="text" id="searchInput" placeholder="Ara">
+            </div>
+            <!--Header menüdeki sayfa butonları-->
+            <nav class="header-nav">
+                <a href="hakkinda.html" class="nav-text-link">Hakkımızda</a>
+                <a href="paylas.html" class="nav-text-link">Eser Paylaş</a>
+                <a href="koleksiyon.html" class="nav-text-link">Koleksiyon</a>
+                <div class="auth-buttons" id="authButtons">
+                    <a href="giris.html" class="btn-gradient btn-sm">Giriş Yap</a>
+                    <a href="kayit.html" class="btn-dark-pill btn-sm">Kayıt Ol</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <!--Ana içerik-->
+    <main class="container main-content">
+        <!-- Galeri  -->
+        <section class="gallery-section">
+            <div class="gallery-header">
+                <h1>Keşfet <span class="gradient-text">Sanat Galerisi</span></h1>
+            </div>
+
+            <!--Kategori menüsü-->
+            <div class="category-slider-wrapper">
+                <button type="button" class="cat-arrow" id="scrollLeftBtn" aria-label="Önceki kategoriler">&#8249;</button>
+                
+                <div class="filter-bar" id="filterButtons">
+                    <!--kategoriler-->
+                    <button class="filter-btn active" data-category="Tümü">Tümü</button>
+                    <button class="filter-btn" data-category="Portre">Portre</button>
+                    <button class="filter-btn" data-category="Figür Çizimi">Figür Çizimi</button>
+                    <button class="filter-btn" data-category="Peyzaj">Peyzaj</button>
+                    <button class="filter-btn" data-category="Natürmort">Natürmort</button>
+                    <button class="filter-btn" data-category="Karakalem">Karakalem</button>
+                    <button class="filter-btn" data-category="Kuru Boya">Kuru Boya</button>
+                    <button class="filter-btn" data-category="Sulu Boya">Sulu Boya</button>
+                    <button class="filter-btn" data-category="Yağlı Boya">Yağlı Boya</button>
+                    <button class="filter-btn" data-category="Pastel Boya">Pastel Boya</button>
+                    <button class="filter-btn" data-category="Akrilik Boya">Akrilik Boya</button>
+                    <button class="filter-btn" data-category="Dijital Çizim">Dijital Çizim</button>
+                    <button class="filter-btn" data-category="Manga">Manga</button>
+                    <button class="filter-btn" data-category="Sürrealist">Sürrealist</button>
+                    <button class="filter-btn" data-category="Pixel">Pixel</button>
+                </div>
+
+                <button type="button" class="cat-arrow" id="scrollRightBtn" aria-label="Sonraki kategoriler">&#8250;</button>
+            </div>
+
+            <!--4 Sütunlu eser galerisi-->
+            <div class="gallery-grid" id="galleryGrid">
+            
+            </div>
+            <p id="emptyMessage" class="empty-message" style="display: none;">
+                Aradığın kriterlere uygun eser bulunamadı.
+            </p>
+        </section>
+
+        <!-- İlham veren söz-->
+        <section class="quote-section">
+            <div class="quote-card">
+                <div class="quote-content">
+                    <span class="quote-badge">
+                        <span class="dot"></span> İlham Verici Söz
+                    </span>
+                    <blockquote id="quoteText" class="quote-text">“Yükleniyor...”</blockquote>
+                    <p id="quoteAuthor" class="quote-author"></p>
+                </div>
+                <button type="button" id="newQuoteBtn" class="btn-new-quote">
+                    <span class="refresh-icon">↻</span> Yeni Söz
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <!--Footer-->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <a href="index.html" class="logo logo-sm">
+                ink<span class="ink-drop" aria-hidden="true"></span>ra
+            </a>
+            <p>&copy; 2026 Inkora Sanat ve İlham Platformu. Tüm hakları saklıdır.</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

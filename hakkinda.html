@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inkora Hakkımızda</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!--header menü-->
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="header-left">
+                <a href="index.html" class="logo">
+                    ink<span class="ink-drop" aria-hidden="true"></span>ra
+                </a>
+                <a href="index.html" class="nav-text-link">Ana Sayfa</a>
+            </div>
+
+            <nav class="header-nav">
+                <a href="hakkinda.html" class="btn-gradient btn-sm">Hakkımızda</a>
+                <a href="paylas.html" class="nav-text-link">Eser Paylaş</a>
+                <a href="koleksiyon.html" class="nav-text-link">Koleksiyon</a>
+                <div class="auth-buttons" id="authButtons">
+                    <a href="giris.html" class="btn-gradient btn-sm">Giriş Yap</a>
+                    <a href="kayit.html" class="btn-dark-pill btn-sm">Kayıt Ol</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container main-content">
+        <!--tanıtım kartı-->
+        <section class="about-hero">
+            <h1>Mürekkebin İzinde, <span class="gradient-text">Sınırsız İlham</span></h1>
+            <p class="about-lead">
+                Inkora; amatör ve profesyonel çizerlerin, geleneksel ve dijital sanat tutkunlarının eserlerini özgürce
+                paylaşabildiği, birbirinden ilham aldığı ve sanatı karanlık, dikkat dağıtmayan bir sahnede sergilediği
+                modern bir topluluk platformudur.
+            </p>
+        </section>
+
+        <!--3 özellik kartı-->
+        <section class="about-features">
+            <article class="feature-card accent-blue">
+                <span class="feature-num">01</span>
+                <h2>Özgür Paylaşım</h2>
+                <p>İster ilk karakalem eskizin ister tamamlanmış dijital illüstrasyonun olsun; her çizgi burada değerlidir ve kendi izleyicisini bulur.</p>
+            </article>
+
+            <article class="feature-card accent-purple">
+                <span class="feature-num">02</span>
+                <h2>Sanat Odaklı Sahne</h2>
+                <p>Derin siyah zemin ve dengeli renk vurguları, göz yormadan yalnızca eserinin renklerini, dokusunu ve ruhunu öne çıkarır.</p>
+            </article>
+
+            <article class="feature-card accent-violet">
+                <span class="feature-num">03</span>
+                <h2>Birlikte Büyüyen İlham</h2>
+                <p>Yorumlar, koleksiyonlar ve usta sanatçıların zamansız sözleriyle yaratıcılık ateşini her gün canlı tutuyoruz.</p>
+            </article>
+        </section>
+
+        <!--desteklenen sanat dalları-->
+        <section class="about-categories-card">
+            <h2>Desteklenen Sanat Dalları</h2>
+            <p class="section-desc">Gelenekselden dijitale Inkora'da paylaşabileceğin tüm kategoriler:</p>
+            <div class="about-cat-list">
+                <span class="about-cat-pill">Portre</span>
+                <span class="about-cat-pill">Figür Çizimi</span>
+                <span class="about-cat-pill">Peyzaj</span>
+                <span class="about-cat-pill">Natürmort</span>
+                <span class="about-cat-pill">Karakalem</span>
+                <span class="about-cat-pill">Kuru Boya</span>
+                <span class="about-cat-pill">Sulu Boya</span>
+                <span class="about-cat-pill">Yağlı Boya</span>
+                <span class="about-cat-pill">Pastel Boya</span>
+                <span class="about-cat-pill">Akrilik Boya</span>
+                <span class="about-cat-pill">Dijital Çizim</span>
+                <span class="about-cat-pill">Pixel</span>
+                <span class="about-cat-pill">Karikatür</span>
+                <span class="about-cat-pill">Çizgi Roman</span>
+                <span class="about-cat-pill">Manga</span>
+                <span class="about-cat-pill">Sürrealist</span>
+            </div>
+        </section>
+
+        <!--kategori önerisi ve iletişim formları-->
+        <section class="about-forms-grid">
+            <!--kategori önerisi-->
+            <div class="about-form-card">
+                <span class="card-eyebrow">Kategori Talebi</span>
+                <h2>Aradığın Kategori Listede Yok Mu?</h2>
+                <p class="section-desc">Eklenmesini istediğin yeni sanat dalını bize yaz, inceleyip listeye ekleyelim.</p>
+
+                <form id="categorySuggestForm" novalidate>
+                    <div class="form-group">
+                        <label for="suggestCatName" class="form-label">Önerilen Kategori Adı</label>
+                        <input type="text" id="suggestCatName" class="form-input" maxlength="50" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="suggestCatDesc" class="form-label">Kısa Açıklama (İsteğe bağlı)</label>
+                        <textarea id="suggestCatDesc" class="form-input form-textarea" rows="3" maxlength="200"></textarea>
+                    </div>
+
+                    <p id="suggestFeedback" class="form-feedback" aria-live="polite"></p>
+                    <button type="submit" class="btn-gradient btn-about-submit">Kategori Önerisi Gönder</button>
+                </form>
+            </div>
+
+            <!--iletişim kartı-->
+            <div class="about-form-card">
+                <span class="card-eyebrow">İletişim</span>
+                <h2>Bize Ulaşın</h2>
+                <p class="section-desc">Görüş, öneri veya iş birliği için mesajını doğrudan iletebilirsin.</p>
+
+                <form id="contactForm" novalidate>
+                    <div class="contact-row">
+                        <div class="form-group">
+                            <label for="contactName" class="form-label">Adın</label>
+                            <input type="text" id="contactName" class="form-input" maxlength="60" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contactEmail" class="form-label">E-posta</label>
+                            <input type="email" id="contactEmail" class="form-input" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactMessage" class="form-label">Mesajın</label>
+                        <textarea id="contactMessage" class="form-input form-textarea" rows="3" maxlength="400" required></textarea>
+                    </div>
+
+                    <p id="contactFeedback" class="form-feedback" aria-live="polite"></p>
+                    <button type="submit" class="btn-dark-pill btn-about-submit">Mesajı Gönder</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!--footer-->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <a href="index.html" class="logo logo-sm">
+                ink<span class="ink-drop" aria-hidden="true"></span>ra
+            </a>
+            <p>&copy; 2026 Inkora Sanat ve İlham Platformu. Tüm hakları saklıdır.</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inkora Eser Paylaş</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!--header-->
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="header-left">
+                <a href="index.html" class="logo">
+                    ink<span class="ink-drop" aria-hidden="true"></span>ra
+                </a>
+                <a href="index.html" class="nav-text-link">Ana Sayfa</a>
+            </div>
+
+            <nav class="header-nav">
+                <a href="hakkinda.html" class="nav-text-link">Hakkımızda</a>
+                <a href="paylas.html" class="btn-gradient btn-sm">Eser Paylaş</a>
+                <a href="koleksiyon.html" class="nav-text-link">Koleksiyon</a>
+                <div class="auth-buttons" id="authButtons">
+                    <a href="giris.html" class="btn-gradient btn-sm">Giriş Yap</a>
+                    <a href="kayit.html" class="btn-dark-pill btn-sm">Kayıt Ol</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <!--Ana içerik-->
+    <main class="container main-content">
+        <section class="share-page-header">
+            <h1>Yeni <span class="gradient-text">Eser Paylaş</span></h1>
+            <p class="share-subtitle">Çizimini toplulukla buluştur, hikayesini anlat ve sağdaki canlı önizlemeden nasıl görüneceğini incele.</p>
+        </section>
+        <!--sol tarafta form sağ tarfta canlı önizleme-->
+        <section class="share-layout">
+            <!--eser ekleme formu sol sütun-->
+            <form id="shareForm" class="share-form-card" novalidate>
+                <!--görsel yükleme-->
+                <div class="form-group">
+                    <label class="form-label">Eser Görseli</label>
+                    <div class="upload-dropzone" id="dropzone">
+                        <input type="file" id="imageFileInput" accept="image/png, image/jpeg, image/webp, image/svg+xml" hidden>
+                        <div class="upload-icon">⬆</div>
+                        <p class="upload-title">
+                            Görseli buraya sürükle veya <button type="button" class="upload-link" id="fileSelectBtn">dosya seç</button>
+                        </p>
+                        <span class="upload-hint">PNG, JPG, WEBP veya SVG desteklenir</span>
+                    </div>
+
+                    <label for="imageUrlInput" class="url-note">Veya görsel bağlantısı (URL) ile ekleyebilirsin:</label>
+                    <div class="url-apply-row">
+                        <input type="url" id="imageUrlInput" class="form-input" aria-label="Görsel URL">
+                        <button type="button" id="applyUrlBtn" class="btn-dark-pill btn-apply">Uygula</button>
+                    </div>
+                </div>
+
+                <!--eser başlığı-->
+                <div class="form-group">
+                    <label for="artTitleInput" class="form-label">Eser Başlığı</label>
+                    <input type="text" id="artTitleInput" class="form-input" maxlength="80" required>
+                </div>
+
+                <!--kategori seçimi-->
+                <div class="form-group">
+                    <label class="form-label">Kategori</label>
+                    <div class="share-category-grid" id="shareCategoryList">
+                        <button type="button" class="cat-chip" data-cat="Portre">Portre</button>
+                        <button type="button" class="cat-chip" data-cat="Figür Çizimi">Figür Çizimi</button>
+                        <button type="button" class="cat-chip" data-cat="Peyzaj">Peyzaj</button>
+                        <button type="button" class="cat-chip" data-cat="Natürmort">Natürmort</button>
+                        <button type="button" class="cat-chip" data-cat="Karakalem">Karakalem</button>
+                        <button type="button" class="cat-chip" data-cat="Kuru Boya">Kuru Boya</button>
+                        <button type="button" class="cat-chip" data-cat="Sulu Boya">Sulu Boya</button>
+                        <button type="button" class="cat-chip" data-cat="Yağlı Boya">Yağlı Boya</button>
+                        <button type="button" class="cat-chip" data-cat="Pastel Boya">Pastel Boya</button>
+                        <button type="button" class="cat-chip" data-cat="Akrilik Boya">Akrilik Boya</button>
+                        <button type="button" class="cat-chip active" data-cat="Dijital Çizim">Dijital Çizim</button>
+                        <button type="button" class="cat-chip" data-cat="Pixel">Pixel</button>
+                        <button type="button" class="cat-chip" data-cat="Karikatür">Karikatür</button>
+                        <button type="button" class="cat-chip" data-cat="Çizgi Roman">Çizgi Roman</button>
+                        <button type="button" class="cat-chip" data-cat="Manga">Manga</button>
+                        <button type="button" class="cat-chip" data-cat="Sürrealist">Sürrealist</button>
+                    </div>
+                </div>
+
+                <!--açıklama-->
+                <div class="form-group">
+                    <div class="label-row">
+                        <label for="artDescInput" class="form-label">Açıklama</label>
+                        <span class="char-counter" id="descCounter">0 / 300</span>
+                    </div>
+                    <textarea id="artDescInput" class="form-input form-textarea" maxlength="300" rows="4"></textarea>
+                </div>
+
+                <!--etiketler-->
+                <div class="form-group">
+                    <label for="tagInput" class="form-label">Etiketler</label>
+                    <input type="text" id="tagInput" class="form-input">
+                    <div class="selected-tags" id="selectedTags"></div>
+                </div>
+
+                <!-- izinler -->
+                <div class="toggle-group">
+                
+                    <div class="toggle-row">
+                        <div>
+                            <p class="toggle-title">Kaydetmeye izin ver</p>
+                            <p class="toggle-desc">Kullanıcılar eserini koleksiyonlarına kaydedebilsin.</p>
+                        </div>
+                        <label class="switch">
+                            <input type="checkbox" id="allowSave" checked>
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                </div>
+
+                <p id="shareFormMessage" class="form-feedback" aria-live="polite"></p>
+
+                <button type="submit" class="btn-gradient btn-publish">Eseri Yayınla</button>
+            </form>
+
+            <!-- Sağ Sütun: Canlı Kart Önizlemesi -->
+            <aside class="preview-column">
+                <div class="preview-header">
+                    <span class="preview-label">CANLI KART ÖNİZLEMESİ</span>
+                    <span class="preview-live">Anlık güncellenir</span>
+                </div>
+
+                <article class="preview-card">
+                    <div class="preview-thumb" id="previewThumb">
+                        <span class="cat-badge" id="previewCategory">Dijital Çizim</span>
+                        <div class="preview-placeholder" id="previewPlaceholder">
+                            <span class="placeholder-icon">🖼️</span>
+                            <span>Görsel Alanı</span>
+                        </div>
+                        <img id="previewImage" src="" alt="Eser Önizlemesi" style="display: none;">
+                    </div>
+
+                    <div class="preview-body">
+                        <h3 id="previewTitle">Eser Başlığı</h3>
+                        <p class="art-author" id="previewAuthor">@inkora_sanatci</p>
+                        <p class="preview-desc" id="previewDesc">Eserinin hikayesi burada görünecek...</p>
+                        <div class="art-tags" id="previewTags"></div>
+                    </div>
+                </article>
+            </aside>
+        </section>
+    </main>
+
+    <!-- Alt Bilgi -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <a href="index.html" class="logo logo-sm">
+                ink<span class="ink-drop" aria-hidden="true"></span>ra
+            </a>
+            <p>&copy; 2026 Inkora Sanat ve İlham Platformu. Tüm hakları saklıdır.</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

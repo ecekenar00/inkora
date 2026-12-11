@@ -1,0 +1,212 @@
+[
+  {
+    "id": 1,
+    "sanatci": "Pablo Picasso",
+    "soz": "Sanat, ruhumuzdaki günlük hayatın tozlarını siler."
+  },
+  {
+    "id": 2,
+    "sanatci": "Pablo Picasso",
+    "soz": "Her çocuk bir sanatçıdır. Asıl mesele büyüdüğümüzde sanatçı kalabilmek."
+  },
+  {
+    "id": 3,
+    "sanatci": "Pablo Picasso",
+    "soz": "Yaratıcılığın en büyük düşmanı sağduyudur."
+  },
+  {
+    "id": 4,
+    "sanatci": "Pablo Picasso",
+    "soz": "Sanat, gerçeği fark etmemizi sağlayan yalandır."
+  },
+  {
+    "id": 5,
+    "sanatci": "Pablo Picasso",
+    "soz": "Yapamayacağınızı düşündüğünüz şeyi yapın."
+  },
+  {
+    "id": 6,
+    "sanatci": "Vincent van Gogh",
+    "soz": "Büyük şeyler, küçük şeylerin bir araya gelmesiyle yapılır."
+  },
+  {
+    "id": 7,
+    "sanatci": "Vincent van Gogh",
+    "soz": "Sanatta önce duyguyu koy, teknik sonra gelir."
+  },
+  {
+    "id": 8,
+    "sanatci": "Vincent van Gogh",
+    "soz": "Bir resimde ruhunu görmek gerekir."
+  },
+  {
+    "id": 9,
+    "sanatci": "Vincent van Gogh",
+    "soz": "Beni hatırlamaları için değil, kalbimden geleni ifade etmek için çalışıyorum."
+  },
+  {
+    "id": 10,
+    "sanatci": "Vincent van Gogh",
+    "soz": "Hayatı sevin, çünkü sanat hayatın ta kendisidir."
+  },
+  {
+    "id": 11,
+    "sanatci": "Leonardo da Vinci",
+    "soz": "Sanat asla bitmez, yalnızca terk edilir."
+  },
+  {
+    "id": 12,
+    "sanatci": "Leonardo da Vinci",
+    "soz": "Resim zihnin şiiridir."
+  },
+  {
+    "id": 13,
+    "sanatci": "Leonardo da Vinci",
+    "soz": "Gözler, ruhun pencereleridir."
+  },
+  {
+    "id": 14,
+    "sanatci": "Leonardo da Vinci",
+    "soz": "Doğa, en büyük öğretmendir."
+  },
+  {
+    "id": 15,
+    "sanatci": "Salvador Dalí",
+    "soz": "Mükemmel olmaktan korkma, ona asla ulaşamayacaksın."
+  },
+  {
+    "id": 16,
+    "sanatci": "Salvador Dalí",
+    "soz": "Sanat görünmeyeni görünür kılmaktır."
+  },
+  {
+    "id": 17,
+    "sanatci": "Salvador Dalí",
+    "soz": "Zekânın devamlılığı, hayal gücünün gücündedir."
+  },
+  {
+    "id": 18,
+    "sanatci": "Salvador Dalí",
+    "soz": "Gerçekten fark yaratmak için önce farklı olmalısın."
+  },
+  {
+    "id": 19,
+    "sanatci": "Michelangelo",
+    "soz": "Sanat, Tanrı’nın insanlara verdiği nefesin yansımasıdır."
+  },
+  {
+    "id": 20,
+    "sanatci": "Michelangelo",
+    "soz": "Taşın içinde meleği gördüm ve onu özgür bırakana dek yonttum."
+  },
+  {
+    "id": 21,
+    "sanatci": "Michelangelo",
+    "soz": "Daha büyük bir dehaya ulaşmanın yolu, sürekli çalışmaktır."
+  },
+  {
+    "id": 22,
+    "sanatci": "Michelangelo",
+    "soz": "Küçük düşünmek, büyük günahların en büyüğüdür."
+  },
+  {
+    "id": 23,
+    "sanatci": "Michelangelo",
+    "soz": "Sanat, sonsuz bir mücadeledir."
+  },
+  {
+    "id": 24,
+    "sanatci": "Mustafa Kemal Atatürk",
+    "soz": "Bir millet sanattan ve sanatkardan mahrumsa tam bir hayata malik olamaz. Böyle bir millet bir ayağı topal, bir kolu çolak, sakat ve alil bir kimse gibidir. Sanatsız kalan bir milletin hayat damarlarından biri kopmuş olur."
+  },
+  {
+    "id": 25,
+    "sanatci": "Mustafa Kemal Atatürk",
+    "soz": "Sanat güzelliğin ifadesidir… Bu ifade söz ile olursa şiir, nağme ile olursa musiki, nakş ile olursa ressamlık, oyma ile olursa heykeltıraşlık, bina ile olursa mimarlık… olur."
+  },
+  {
+    "id": 26,
+    "sanatci": "Mustafa Kemal Atatürk",
+    "soz": "Sanatkar, toplumda uzun mücadele ve gayretlerden sonra alnında ışığı ilk hisseden insandır."
+  },
+  {
+    "id": 27,
+    "sanatci": "Mustafa Kemal Atatürk",
+    "soz": "Hayatta müzik lazım değildir. Çünkü hayat müziktir. Müzik ile ilgisi olmayan varlıklar insan değildirler. Eğer söz konusu olan hayat, insan hayatı ise müzik mutlaka vardır. Müziksiz hayat zaten mevcut olamaz. Müzik hayatın neşesi, ruhu, sevinci ve her şeyidir."
+  },
+  {
+    "id": 28,
+    "sanatci": "Mustafa Kemal Atatürk",
+    "soz": "İnsanlarda bir takım ince, yüksek ve asil duygular vardır ki insan onlarla yaşar. İşte o ince, yüksek, derin ve asil duyguları en çok duyabilen ve diğer insanlara duyurabilen şairdir."
+  },
+  {
+    "id": 29,
+    "sanatci": "Mustafa Kemal Atatürk",
+    "soz": "Yüksek bir insan toplumu olan Türk Milletinin tarihi bir özelliği de güzel sanatları sevmek ve onunla yükselmektir. Bunun içindir ki, milletimizin yüksek karakterini, yorulmaz çalışkanlığını, doğuştan gelen zekasını, ilme bağlılığını, güzel sanatlar sevgisini ve milli birlik duygusunu devamlı olarak ve her türlü vasıta ve önlemlerle bağlayarak geliştirmek milli idealimizdir."
+  },
+  {
+    "id": 30,
+    "sanatci": "Mustafa Kemal Atatürk",
+    "soz": "Güzel sanatların her dalı için, T.B.M.M.’nin göstereceği ilgi ve emek, milletin insani ve medeni hayatı ve çalışkanlık veriminin artması için çok etkilidir."
+  },
+  {
+    "id": 31,
+    "sanatci": "Mustafa Kemal Atatürk",
+    "soz": "Hepiniz milletvekili olabilirsiniz, Bakan olabilirsiniz; hatta Cumhurbaşkanı olabilirsiniz, fakat sanatkar olamazsınız."
+  },
+  {
+    "id": 32,
+    "sanatci": "Mustafa Kemal Atatürk",
+    "soz": "Güzel sanatlarda başarı; bütün inkılapların başarılı olduğunun en kesin delilidir. Bunda başarılı olmayan milletlere ne yazıktır. Onlar bütün başarılarına rağmen medeniyet alanında, yüksek insanlık sıfatıyla tanınmaktan daima yoksun kalacaklardır."
+  },
+  {
+    "id": 33,
+    "sanatci": "Mustafa Kemal Atatürk",
+    "soz": "İnsanlar olgunlaşmak için bazı şeylere muhtaçtır. Bir millet ki resim yapmaz, millet ki, heykel yapmaz, millet ki, tekniğin gerektirdiği şeyleri yapmaz; itiraf etmeli ki o milletin ilerleme yolunda yeri yoktur."
+  },
+  {
+    "id": 34,
+    "sanatci": "Mustafa Kemal Atatürk",
+    "soz": "Güzel sanatların hepsinde, ulus gençliğinin ne türlü ilerletilmesini istediğinizi bilirim. Ancak bunda en çabuk, en önde götürülmesi gerekli olan Türk müziğidir. Bu ulusun yani değişikliğine ölçü, müzikte değişikliği alabilmesi, kavrayabilmesidir…"
+  },
+  {
+    "id": 35,
+    "sanatci": "Mustafa Kemal Atatürk",
+    "soz": "Dünyada medeni olmak, ilerlemek ve olgunlaşmak isteyen herhangi bir millet mutlaka heykel yapacak ve heykeltıraş yetiştirecektir."
+  },
+  {
+    "id": 36,
+    "sanatci": "Mustafa Kemal Atatürk",
+    "soz": "Aydın ve dindar olan milletimiz, ilerlemenin sebeplerinden biri olan heykeltıraşlığı en üst derecede ilerletecek ve memleketimizin her köşesinde atalarımızın ve bunlardan sonra yetişecek evlatlarımızın hatıralarını güzel heykellerle dünyaya ilan edecektir."
+  },
+  {
+    "id": 37,
+    "sanatci": "Mustafa Kemal Atatürk",
+    "soz": "Sanatkar, cemiyette uzun ceht (aşırı çalışma) ve gayretlerden sonra alnında ışığı ilk hisseden insandır."
+  },
+  {
+    "id": 38,
+    "sanatci": "Mustafa Kemal Atatürk",
+    "soz": "Bunun içindir ki milletimizin… güzel sanatlara sevgisini… her türlü vasıta ve tedbirlerle besleyerek inkişaf ettirmek milli ülkümüzdür."
+  },
+  {
+    "id": 39,
+    "sanatci": "Mustafa Kemal Atatürk",
+    "soz": "Sanatçı, esaslı kültür sahibi olmalı ve tarihi iyi bilmelidir."
+  },
+  {
+    "id": 40,
+    "sanatci": "Mustafa Kemal Atatürk",
+    "soz": "Sanatkar el öpmez; sanatkarın eli öpülür!"
+  },
+  {
+    "id": 41,
+    "sanatci": "Mustafa Kemal Atatürk",
+    "soz": "Hayatlarını büyük bir sanata vakfeden bu çocukları sevelim."
+  },
+  {
+    "id": 42,
+    "sanatci": "Mustafa Kemal Atatürk",
+    "soz": "Türk milletinin tarihi bir vasfı da güzel sanatları sevmek ve onda yükselmektir. Bunun içindir ki, milletimizin güzel sanatlara sevgisini mütemadiyen ve her türlü vasıta ve tedbirle besleyerek inkişaf ettirmek milli ülkümüzdür."
+  }
+]

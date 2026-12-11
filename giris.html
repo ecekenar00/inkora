@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inkora Giriş Yap</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!--header-->
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="header-left">
+                <a href="index.html" class="logo">
+                    ink<span class="ink-drop" aria-hidden="true"></span>ra
+                </a>
+                <a href="index.html" class="nav-text-link">Ana Sayfa</a>
+            </div>
+
+            <nav class="header-nav">
+                <a href="hakkinda.html" class="nav-text-link">Hakkımızda</a>
+                <a href="paylas.html" class="nav-text-link">Eser Paylaş</a>
+                <a href="koleksiyon.html" class="nav-text-link">Koleksiyon</a>
+                <div class="auth-buttons" id="authButtons">
+                    <a href="giris.html" class="btn-gradient btn-sm">Giriş Yap</a>
+                    <a href="kayit.html" class="btn-dark-pill btn-sm">Kayıt Ol</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container auth-main">
+        <section class="auth-card">
+            <div class="auth-header">
+                <h1>Tekrar Hoş Geldin</h1>
+                <p>Inkora hesabına giriş yap ve çizimlerini paylaş.</p>
+            </div>
+
+            <form id="loginForm" novalidate>
+                <div class="form-group">
+                    <label for="loginIdentifier" class="form-label">E-posta veya Kullanıcı Adı</label>
+                    <input type="text" id="loginIdentifier" class="form-input" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="loginPassword" class="form-label">Şifre</label>
+                    <input type="password" id="loginPassword" class="form-input" required>
+                </div>
+
+                <p id="loginFeedback" class="form-feedback" aria-live="polite"></p>
+
+                <button type="submit" class="btn-gradient btn-auth-submit">Giriş Yap</button>
+            </form>
+
+            <p class="auth-switch">
+                Hesabın yok mu? <a href="kayit.html">Kayıt Ol</a>
+            </p>
+        </section>
+    </main>
+
+    <!--footer -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <a href="index.html" class="logo logo-sm">
+                ink<span class="ink-drop" aria-hidden="true"></span>ra
+            </a>
+            <p>&copy; 2026 Inkora Sanat ve İlham Platformu. Tüm hakları saklıdır.</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
